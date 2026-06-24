@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Tsholo's Exquisite Restaurant</title>
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <header class="header">
+        <div class="container">
+          <a href="index.html" class="logo">
+            <img src="images/logo.jpg" alt="Tsholo's Exquisite Restaurant" />
+          </a>
+
+          <nav class="navbar">
+            <ul class="nav-links">
+              <li><a href="index.html">Home</a></li>
+
+              <li><a href="about.html">About</a></li>
+
+              <li><a href="menu.html">Menu</a></li>
+
+              <li><a href="gallery.html">Gallery</a></li>
+
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+
+          <a href="#" class="btn order-btn"> Order Now </a>
+
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </header>
+      <section class="menu-hero">
+        <div class="menu-hero-content">
+          <span>Freshly Prepared Daily</span>
+
+          <h1>Our Delicious Menu</h1>
+
+          <p>
+            From loaded Kotas to juicy Burgers, Wings and Braai Plates. We've
+            got something for everyone.
+          </p>
+
+          <a href="#menu-grid" class="btn primary"> Explore Menu </a>
+        </div>
+      </section>
+
+      <!-- Filter buttons -->
+      <section class="menu-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+
+        <button class="filter-btn" data-filter="kota">Kotas</button>
+
+        <button class="filter-btn" data-filter="burger">Burgers</button>
+
+        <button class="filter-btn" data-filter="wings">Wings</button>
+
+        <button class="filter-btn" data-filter="braai">Braai Plates</button>
+      </section>
+
+      <section class="menu-items" id="menu-grid">
+        <div class="products-grid">
+          <!-- Kota -->
+
+          <div class="product-card kota">
+            <img src="images/kota.jpg" alt="Small Kota" />
+
+            <div class="product-info">
+              <h3>Small Kota</h3>
+
+              <p>Perfect quick meal packed with flavour.</p>
+
+              <div class="product-bottom">
+                <span class="price"> R35 </span>
+
+                <a href="#" class="btn primary"> Order </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Medium Kota -->
+
+          <div class="product-card kota">
+            <img src="images/kota2.jpg" alt="Medium Kota" />
+
+            <div class="product-info">
+              <h3>Medium Kota</h3>
+
+              <p>Bigger, tastier and loaded with fillings.</p>
+
+              <div class="product-bottom">
+                <span class="price"> R50 </span>
+
+                <a href="#" class="btn primary"> Order </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- XL Kota -->
+
+          <div class="product-card kota">
+            <img src="images/xl-kota.jpg" alt="XL Kota" />
+
+            <div class="product-info">
+              <h3>XL Kota</h3>
+
+              <p>Our signature fully loaded Kota.</p>
+
+              <div class="product-bottom">
+                <span class="price"> R85 </span>
+
+                <a href="#" class="btn primary"> Order </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Burger -->
+
+          <div class="product-card burger">
+            <img src="images/burger.jpg" alt="Burger" />
+
+            <div class="product-info">
+              <h3>Beef Burger</h3>
+
+              <p>Juicy beef burger with fresh toppings.</p>
+
+              <div class="product-bottom">
+                <span class="price"> R55 </span>
+
+                <a href="#" class="btn primary"> Order </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- download menu section -->
+      <section class="download-menu">
+        <h2>Want The Full Menu?</h2>
+
+        <p>Download our complete menu and browse all available meals.</p>
+
+        <a href="assets/menu.pdf" download class="btn primary">
+          Download Menu PDF
+        </a>
+      </section>
+
+      <section class="order-process">
+        <div class="section-title">
+          <span>Quick & Easy</span>
+
+          <h2>How To Order</h2>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="number">1</div>
+
+            <h3>Choose Meal</h3>
+          </div>
+
+          <div class="step">
+            <div class="number">2</div>
+
+            <h3>WhatsApp Order</h3>
+          </div>
+
+          <div class="step">
+            <div class="number">3</div>
+
+            <h3>Collect & Enjoy</h3>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Column 1 -->
+        <div class="footer-col">
+          <img
+            src="images/logo.jpg"
+            alt="Tsholo's Exquisite Restaurant Logo"
+            class="footer-logo"
+          />
+
+          <p>
+            Serving delicious Kotas, Burgers, Wings, Dagwoods, Braai Plates and
+            more to the people of Thaba Nchu and surrounding areas.
+          </p>
+        </div>
+
+        <!-- Column 2 -->
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="menu.html">Menu</a></li>
+
+            <li><a href="gallery.html">Gallery</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+
+        <div class="footer-col">
+          <h3>Popular Meals</h3>
+
+          <ul>
+            <li>XL Kotas</li>
+
+            <li>Burgers</li>
+
+            <li>Chicken Wings</li>
+
+            <li>Braai Plates</li>
+
+            <li>Dagwoods</li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+
+          <p>
+            <i class="fas fa-phone"></i>
+            +27 78 295 4322
+          </p>
+
+          <p>
+            <i class="fab fa-whatsapp"></i>
+            WhatsApp Orders
+          </p>
+
+          <p>
+            <i class="fas fa-map-marker-alt"></i>
+            Thaba Nchu, Free State
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="socials">
+          <a href="#">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-tiktok"></i>
+          </a>
+        </div>
+
+        <p>© 2026 Tsholo's Exquisite Restaurant. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <a href="https://wa.me/27782954322" class="whatsapp-float">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
